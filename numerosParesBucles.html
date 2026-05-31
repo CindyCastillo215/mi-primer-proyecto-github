@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucles Numeros Pares de 1 al 100</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-4">
+        
+        <div class="card border-success mb-4">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">Mi primer JavaScript</h1>
+            </div>
+            <div class="card-body text-primary text-center">
+                <script type="text/JavaScript">
+                    document.write("<b>Ejemplo de for números pares</b><br><br>");
+                    let resFor = ""; 
+                    let x;
+                    for(x = 1; x <= 50; x++){
+                        let par = x * 2;
+                        if (par === 100) { resFor += par; } 
+                        else { resFor += par + ", "; }
+                    }
+                    document.write("<i><b>" + resFor + "</b></i>");
+                </script>
+            </div>
+            <div class="card-footer text-center text-primary">
+                Obtener los números pares del 1 al 100 
+            </div>
+        </div>
+
+        <div class="card border-success mb-4">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">Mi primer JavaScript</h1>
+            </div>
+            <div class="card-body text-primary text-center">
+                <script type="text/JavaScript">
+                    document.write("<b>Ejemplo de while números pares</b><br><br>");
+                    let resWhile = "";
+                    let y = 1;
+                    while(y <= 50){
+                        let par = y * 2;
+                        if (par === 100) { resWhile += par; }
+                        else { resWhile += par + ", "; }
+                        y++;
+                    }
+                    document.write("<i><b>" + resWhile + "</b></i>");
+                </script>
+            </div>
+            <div class="card-footer text-center text-primary">
+                Obtener los números pares del 1 al 100 
+            </div>
+        </div>
+
+        <div class="card border-success mb-4">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">Mi primer JavaScript</h1>
+            </div>
+            <div class="card-body text-primary text-center">
+                <script type="text/JavaScript">
+                    document.write("<b>Ejemplo de do while números pares</b><br><br>");
+                    let resDo = "";
+                    let z = 1;
+                    do {
+                        let par = z * 2;
+                        if (par === 100) { resDo += par; }
+                        else { resDo += par + ", "; }
+                        z++;
+                    } while(z <= 50);
+                    document.write("<i><b>" + resDo + "</b></i>");
+                </script>
+            </div>
+            <div class="card-footer text-center text-primary">
+                Obtener los números pares del 1 al 100 
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

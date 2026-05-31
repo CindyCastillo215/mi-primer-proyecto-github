@@ -1,0 +1,23 @@
+body{
+    background-color: palegoldenrod;
+}
+
+.contenedor
+{
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2 rem 2 rem;
+    background-color: #ffffff;
+    color: #072E91;
+    border: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.00);
+    line-height: 2;
+}
+
+th {
+  font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}

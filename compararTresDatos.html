@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparación de Números</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assests/css/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Determinar el Mayor
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejercicio: El mayor de 3 números</b><br><br>");
+                        
+                        let dato1 = parseInt(prompt("Ingresa el primer número:", "0"));
+                        let dato2 = parseInt(prompt("Ingresa el segundo número:", "0"));
+                        let dato3 = parseInt(prompt("Ingresa el tercer número:", "0"));
+
+                        if (isNaN(dato1) || isNaN(dato2) || isNaN(dato3)) {
+                            document.write("Por favor, ingresa números válidos.");
+                        } 
+                        else {
+                            document.write("El mayor entre " + dato1 + ", " + dato2 + " y " + dato3 + " es:<br>");
+
+                            let mayor;
+
+                            if (dato1 >= dato2 && dato1 >= dato3) {
+                                mayor = dato1;
+                            } 
+                            else if (dato2 >= dato3) {
+                                mayor = dato2;
+                            } 
+                            else {
+                                mayor = dato3;
+                            }
+
+                            document.write("<h2 class='display-4 text-success'>" + mayor + "</h2>");
+                        }
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                    Determinar el mayor de 3 números utilizando la estructura if - else.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

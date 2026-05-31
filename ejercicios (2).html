@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leer numero y hacer su tabla de multiplicar</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assests/css/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <table class = "table table-striped contenedor"> 
+        <thead>
+            <tr>
+                <th colspan="100">Tabla de Multiplicar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <script type="text/JavaScript">
+                var numero = parseInt(prompt("Por favor, ingresa tu numero:", "0"));
+                let i,j;
+                for(i=1;i<=numero;i++){
+                    document.write("<tr>");
+                    for(j=1;j<=numero;j++){
+                        document.write("<td>"+(i*j)+"</td>");     
+                    }
+                    document.write("</tr>");
+                }
+            </script>
+        </tbody>
+    </table>
+</body>
+</html>

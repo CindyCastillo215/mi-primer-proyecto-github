@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucles Suma 1 al 100</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+</head>
+<body>
+    <div class="container">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Mi primer JavaScript
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejemplo de For</b>")
+                        let suma = 0;
+                        let i;
+                        var numero = parseInt(prompt("Por favor, ingresa tu numero:", "0"));
+                        for(i=0;i <= numero; i++){
+                            suma += i;
+                        }
+                        document.write("<br><i><b>La suma total de los numeros hasta el "+ numero +" es : "+suma+"</b></i>");
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                        Obtener la suma de los primeros 100 numeros enteros
+                </div>
+                </div>
+            </div>
+    </div>
+
+    <div class="container">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Mi primer JavaScript
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejemplo con While</b>")
+                        let suma1 = 0;
+                        let j = 0;
+                        while(j <= window.numero){
+                            suma1 += j;
+                            j++;
+                        }
+                        document.write("<br><i><b>La suma total de los numeros hasta el "+ numero +" es : "+suma1+"</b></i>");
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                        Obtener la suma de los primeros 100 numeros enteros
+                </div>
+                </div>
+            </div>
+    </div>
+
+    <div class="container">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Mi primer JavaScript
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejemplo con Do While</b>")
+                        let suma2 = 0;
+                        let k = 0;
+                        do{
+                            suma2 += k;
+                            k++;
+                        } while(k <= numero);
+                        document.write("<br><i><b>La suma total de los numeros hasta el "+ numero +" es : "+suma2+"</b></i>");
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                        Obtener la suma de los primeros 100 numeros enteros
+                </div>
+                </div>
+            </div>
+    </div>
+</body>
+</html>

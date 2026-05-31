@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+    <style>
+        body {
+            background-color: palegoldenrod;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .contenedor {
+            width: 100%;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #ffffff;
+            color: #072E91;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            line-height: 1.6;
+        }
+
+        .card-header h1 {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+        }
+
+        .resultado-box {
+            background-color: #f8f9fa;
+            border-left: 5px solid #0dcaf0;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="card border-success shadow-sm">
+            <div class="card-header bg-white">
+                <h1 class="card-title text-info text-center">
+                    Conversor de Temperatura
+                </h1>
+            </div>
+
+            <div class="card-body text-primary">
+                <div class="mb-3">
+                    <label for="celsiusInput" class="form-label">Ingrese temperatura en grados Celsius (°C):</label>
+                    <input type="number" id="celsiusInput" class="form-control" placeholder="Ej: 25" step="any">
+                </div>
+
+                <div class="text-center d-grid gap-2">
+                    <button onclick="convertirTemperatura()" class="btn btn-success btn-lg">Convertir</button>
+                </div>
+
+                <div id="resultados" class="mt-4 d-none">
+                    <div class="resultado-box">
+                        <p class="mb-1"><strong>Resultado en Fahrenheit:</strong></p>
+                        <h4 id="resFahrenheit" class="text-dark">--</h4>
+                    </div>
+                    <div class="resultado-box" style="border-left-color: #ffc107;">
+                        <p class="mb-1"><strong>Resultado en Kelvin:</strong></p>
+                        <h4 id="resKelvin" class="text-dark">--</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-footer text-center text-muted small">
+                Fórmulas aplicadas: °F = °C × 1.8 + 32 | K = °C + 273.15
+            </div>
+        </div>
+    </div>
+
+    <script type="text/JavaScript">
+        function convertirTemperatura() {
+            const input = document.getElementById("celsiusInput").value;
+            const celsius = parseFloat(input);
+
+            if (isNaN(celsius)) {
+                alert("Por favor, ingrese un número válido en grados Celsius.");
+                return;
+            }
+
+            const fahrenheit = (celsius * 1.8) + 32;
+            const kelvin = celsius + 273.15;
+
+            document.getElementById("resFahrenheit").innerText = fahrenheit.toFixed(2) + " °F";
+            document.getElementById("resKelvin").innerText = kelvin.toFixed(2) + " K";
+            document.getElementById("resultados").classList.remove("d-none");
+            
+            console.log(`Conversión exitosa: ${celsius}°C -> ${fahrenheit}°F / ${kelvin}K`);
+        }
+    </script>
+
+</body>
+</html>

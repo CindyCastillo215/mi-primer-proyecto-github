@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procesamiento de Textos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <link rel="stylesheet" href="assests/css/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Análisis de Textos
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejercicios (8)</b><br><br>");
+                        
+                        let n = parseInt(prompt("¿Cuántos textos deseas ingresar?", "0"));
+                        let textos = [];
+
+                        if (isNaN(n) || n <= 0) {
+                            document.write("Por favor, ingresa un número válido mayor a 0.");
+                        } 
+                        
+                        else {
+                            for (let i = 0; i < n; i++) {
+                                let cadena = prompt("Ingresa el texto #" + (i + 1) + ":");
+                                textos.push(cadena);
+                            }
+
+                            document.write("<table class='table table-hover'>");
+                            document.write("<thead><tr><th>Texto Original</th><th>Longitud</th><th>Mayusculas</th><th>Minusculas</th></tr></thead>");
+                            document.write("<tbody>");
+                                
+                            for (let i = 0; i < textos.length; i++) {
+                                let t = textos[i];
+                                document.write("<tr>");
+                                document.write("<td>" + t + "</td>");
+                                document.write("<td>" + t.length + "</td>");
+                                document.write("<td>" + t.toUpperCase() + "</td>");
+                                document.write("<td>" + t.toLowerCase() + "</td>");
+                                document.write("</tr>");
+                            }
+                            document.write("</tbody></table>");
+                        }
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                    Visualizar la longitud, mayúsculas y minúsculas de una secuencia de textos.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

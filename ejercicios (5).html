@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumar 2 Vectores</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card border-success">
+            <div class="card-header">
+                <h1 class="card-title text-info text-center">
+                    Sumar Vector A y B
+                </h1>
+                <div class="card-body text-primary text-center">
+                    <script type="text/JavaScript">
+                        document.write("<b>Ejercicios (5)</b><br><br>");
+                        let n = parseInt(prompt("¿Cuántos elementos deseas que tenga el vector A y B?", "0"));
+                        let A = [];
+                        let B = [];
+                        let C = [];
+                        if (isNaN(n) || n <= 0) {
+                            document.write("Por favor, ingresa un número válido mayor a 0 la próxima vez.");
+                        } 
+                        else {
+                            for (let i = 0; i < n; i++) {
+                                let dato1 = Number(prompt("Ingresa el número para la posición " + (i + 1) + " del vector A:", "0"));
+                                A.push(dato1);
+                            }
+                            for (let i = 0; i < n; i++) {
+                                let dato2 = Number(prompt("Ingresa el número para la posición " + (i + 1) + " del vector B:", "0"));
+                                B.push(dato2);
+                            }
+                        }
+                        for (let i = 0; i < A.length; i++) {
+                            C[i] = A[i] + B[i];
+                        }
+                        document.write("Vector A: [" + A.join(", ") + "]<br>");
+                        document.write("Vector B: [" + B.join(", ") + "]<br>");
+                        document.write("<br><b>El vector C es:</b> [" + C.join(", ") + "]");
+                    </script>
+                </div>
+                <div class="card-footer text-center text-primary">
+                    Sumar dos vectores de tamaño n.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

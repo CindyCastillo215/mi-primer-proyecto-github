@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        .contact-link {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s ease;
+        }
+
+        .contact-link:hover {
+            color: #007bff;
+        }
+
+        .fa-brands,
+        .fa-solid {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://getbootstrap.com/docs/5.0/assets/brand/bootstrap-logo.svg" width="30" height="24" class="me-2">
+                Cindy Castillo
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Ejercicios de JavaScript
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="sumaBucles.html">Bucles Suma</a></li>
+                            <li><a class="dropdown-item" href="numerosParesBucles.html">Bucles Números Pares</a></li>
+                            <li><a class="dropdown-item" href="compararTresDatos.html">Determinar El Mayor</a></li>
+                            <li><a class="dropdown-item" href="TablaMultiplicar.html">Tabla de Multiplicar</a></li>
+                            <li><a class="dropdown-item" href="generarCurp.html">Generar CURP</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="listaEjercicios.html">Lista de Ejercicios</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#acercademi">Acerca de Mi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="row m-0 p-4">
+            <div class="col-9">
+                <h1>¡Hola! Mi nombre es Cindy Karen Castillo Suriano</h1>
+                <h2>Soy alumna de ESCOM</h2>
+            </div>
+        </div>
+    </header>
+
+<!-- Acerca de Mi -->
+<div class="acercaDeMi my-5" id="acercademi">
+    <h2 class="text-center">Acerca de Mi</h2>
+    <div class="p-3 container">
+        <p>
+            Soy estudiante de Ingeniería en Inteligencia Artificial en la Escuela Superior de Cómputo (ESCOM) del Instituto Politécnico Nacional.
+            Me interesa especialmente el desarrollo tecnológico, la programación y el análisis de datos, áreas que considero fundamentales hoy en
+            día para tener mejores oportunidades laborales como para estar preparados para el nivel de innovación que se verá en el futuro.
+        </p>
+        <p>
+            Actualmente me encuentro en cuarto semestre de la carrera cursando seis materias siendo una alumna en situación regular.
+        </p>
+    </div>
+</div>
+
+<!-- Habilidades -->
+<div class="habilidades my-5">
+    <h2 class="text-center" id="habilidades">Habilidades</h2>
+    <div class="container row mx-auto text-center">
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="text-primary">Programación</h5>
+                </div>
+                <div class="card-body">
+                    Python<br>
+                    C / C++<br>
+                    JavaScript
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="text-primary">Tecnologías Web</h5>
+                </div>
+                <div class="card-body">
+                    HTML5<br>
+                    CSS3<br>
+                    Bootstrap
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="text-primary">Análisis y Matemáticas</h5>
+                </div>
+                <div class="card-body">
+                    Probabilidad y Estadística<br>
+                    Álgebra Lineal<br>
+                    Cálculo Multivariable
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Proyectos -->
+<div class="proyectos mx-auto my-5">
+    <h2 class="text-center" id="proyectos">Proyectos</h2>
+    <div class="container row mx-auto text-center">
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">Fundamentos de Inteligencia Artificial</div>
+                <div class="card-body">Proyectos de Fundamentos de Inteligencia Artificial</div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">Probabilidad y Estadística</div>
+                <div class="card-body">Proyectos de Probabilidad y Estadística</div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">Matemáticas Avanzadas para la Ingeniería</div>
+                <div class="card-body">Proyectos de Matemáticas Avanzadas para la Ingeniería</div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mt-3">
+            <div class="card">
+                <div class="card-header">Tecnologías para el Desarrollo de Aplicaciones Web</div>
+                <div class="card-body">Proyectos de Tecnologías para el Desarrollo de Aplicaciones Web</div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mt-3">
+            <div class="card">
+                <div class="card-header">Análisis y Diseño de Sistemas</div>
+                <div class="card-body">Proyectos de Análisis y Diseño de Sistemas</div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mt-3">
+            <div class="card">
+                <div class="card-header">Procesamiento Digital de Imágenes</div>
+                <div class="card-body">Proyectos de Procesamiento Digital de Imágenes</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Contacto -->
+<div class="container my-5" id="contacto">
+    <h2 class="text-center">Contacto</h2>
+    <div class="text-center mt-4">
+        <p>
+            <a href="mailto:castillosurianocindykaren@gmail.com" class="contact-link">
+                <i class="fa-solid fa-envelope"></i>
+                <b>Correo:</b> castillosurianocindykaren@gmail.com
+            </a>
+        </p>
+        <p>
+            <a href="tel:+525565078925" class="contact-link">
+                <i class="fa-solid fa-phone"></i>
+                <b>Teléfono:</b> +52 55 6507 8925
+            </a>
+        </p>
+        <p>
+            <a href="https://www.instagram.com/xindy_dalbytx/" target="_blank" class="contact-link">
+                <i class="fa-brands fa-instagram"></i>
+                <b>Red social:</b> @xindy_dalbytx
+            </a>
+        </p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+        crossorigin="anonymous"></script>
+
+
+</body>
+</html>
